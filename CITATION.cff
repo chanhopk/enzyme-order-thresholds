@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: If you use this software or verification archive, please cite the paper and archive below.
+type: software
+title: Two stability thresholds for enzyme order in substrate cycles (Software and Verification Archive)
+authors:
+- family-names: Park
+  given-names: Chan Ho
+  email: chanho@sju.ac.kr
+  affiliation: Department of Chemistry, Sejong University, Seoul 05006, Republic of Korea
+  orcid: https://orcid.org/0009-0008-9127-6243
+repository-code: https://github.com/chanhopk/enzyme-order-thresholds
+url: https://doi.org/10.5281/zenodo.25221733
+license: MIT
+version: 1.0.0
+doi: 10.5281/zenodo.25221734
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.25221733
+  description: Zenodo concept DOI (all versions)
+preferred-citation:
+  type: article
+  title: Two stability thresholds for enzyme order in substrate cycles
+  authors:
+  - family-names: Park
+    given-names: Chan Ho
+    email: chanho@sju.ac.kr
+    affiliation: Department of Chemistry, Sejong University, Seoul 05006, Republic of Korea
+    orcid: https://orcid.org/0009-0008-9127-6243
+  year: 2026
+  doi: 10.5281/zenodo.25221705
+  url: https://doi.org/10.5281/zenodo.25221705

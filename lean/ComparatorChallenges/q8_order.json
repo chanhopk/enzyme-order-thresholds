@@ -1,0 +1,17 @@
+{
+  "challenge_module": "q8_order",
+  "solution_module": "CyclicDualPhos.Q8Protect",
+  "theorem_names": [
+    "CyclicDualPhos.Q8.protected_order"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/opt/lean/bin/nanoda_bin"
+    ]
+  }
+}

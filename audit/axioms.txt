@@ -1,0 +1,3 @@
+'CyclicDualPhos.Q8.protected_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicDualPhos.Q8.return_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclicDualPhos.Q8.orientation_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

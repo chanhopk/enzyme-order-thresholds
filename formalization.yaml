@@ -1,0 +1,84 @@
+version: v0.4
+project:
+  name: CyclicDualPhos
+  description: Two strict thresholds for the outer and middle groups. Uniform protection
+    for all paired orders. Matched inventory reversal and the order of its contrast
+    infimum. The formal statements begin with the linear mode equations. The kinetic
+    differentiation is given in the article. The prescribed reference rates are essential
+    to the stated scope.
+  authors:
+  - Chan Ho Park
+  license: MIT
+sources:
+- title: Two stability thresholds for enzyme order in substrate cycles
+  authors:
+  - Chan Ho Park
+  type: article
+  location: Theorem 1, Theorem 2, Corollary 3
+  relationship: formalizes
+  id: 10.5281/zenodo.25221706
+classification:
+  arxiv:
+  - math.DS
+  - q-bio.MN
+  msc2020:
+  - 92C45
+  - 34D20
+status:
+  scope: Two strict thresholds for the outer and middle groups. Uniform protection
+    for all paired orders. Matched inventory reversal and the order of its contrast
+    infimum. The formal statements begin with the linear mode equations. The kinetic
+    differentiation is given in the article. The prescribed reference rates are essential
+    to the stated scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+  - description: Uniform protection for all paired orders.
+    declaration: CyclicDualPhos.Q8.protected_order
+    file: lean/CyclicDualPhos/Q8Protect.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: lean/ComparatorChallenges/q8_order.json
+  - description: Strict sequence thresholds for two grouped orders.
+    declaration: CyclicDualPhos.Q8.orientation_threshold
+    file: lean/CyclicDualPhos/Q8Threshold.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: lean/ComparatorChallenges/q8_threshold.json
+  - description: Matched inventory reversal and the order of its contrast infimum.
+    declaration: CyclicDualPhos.Q8.return_scale
+    file: lean/CyclicDualPhos/Q8Conclusion.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: lean/ComparatorChallenges/q8_scale.json
+automation:
+  methods:
+  - method: agent
+    framework: Human-directed AI-assisted formalization
+review:
+  status: self-assessed
+alignment:
+  namespaces:
+  - CyclicDualPhos
+  statements:
+  - source: Theorem 1
+    lean: CyclicDualPhos.Q8.protected_order
+    module: CyclicDualPhos.Q8Protect
+    status: proved
+  - source: Theorem 2
+    lean: CyclicDualPhos.Q8.orientation_threshold
+    module: CyclicDualPhos.Q8Threshold
+    status: proved
+  - source: Corollary 3
+    lean: CyclicDualPhos.Q8.return_scale
+    module: CyclicDualPhos.Q8Conclusion
+    status: proved

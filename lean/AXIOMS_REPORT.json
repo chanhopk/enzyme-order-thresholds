@@ -1,0 +1,37 @@
+{
+  "format": "lab-axioms-report/v1",
+  "pass": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "expected_count": 3,
+  "found_count": 3,
+  "missing": [],
+  "unexpected": [],
+  "duplicates": [],
+  "forbidden": {},
+  "axiom_sets": {
+    "Classical.choice, Quot.sound, propext": 3
+  },
+  "declarations": {
+    "CyclicDualPhos.Q8.protected_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q8.return_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Q8.orientation_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "input_sha256": "bf1ab2297dec73a299bd81b79e1fc289ca2f2ca4ab6b603cabb8618b25d2a20e",
+  "violations": []
+}

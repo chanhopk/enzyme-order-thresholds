@@ -1,0 +1,17 @@
+{
+  "challenge_module": "q8_scale",
+  "solution_module": "CyclicDualPhos.Q8Conclusion",
+  "theorem_names": [
+    "CyclicDualPhos.Q8.return_scale"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/opt/lean/bin/nanoda_bin"
+    ]
+  }
+}

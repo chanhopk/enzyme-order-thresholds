@@ -1,0 +1,17 @@
+{
+  "challenge_module": "q8_threshold",
+  "solution_module": "CyclicDualPhos.Q8Threshold",
+  "theorem_names": [
+    "CyclicDualPhos.Q8.orientation_threshold"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/opt/lean/bin/nanoda_bin"
+    ]
+  }
+}

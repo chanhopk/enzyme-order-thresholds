@@ -1,0 +1,14 @@
+Historical kernel comparison (excerpt)
+Docker server 29.5.2 (linux/aarch64)
+Replay image sha256:a05c0edd3852871a6b1625f42c5b0b823b9d1271aaa8550b0d8e4510a80f34aa
+Cached solution source matches its Lake trace (36e3a7f8b599da88)
+PASS lab-axioms: 1 declaration(s) == expected set, standard axioms only
+c74551d3ec465df4bb5baa76f5a3cca6a5129a3b2eab91eaae08dcbf122698d2  comparator.json
+c4b153949128924f16dbbef67da4c8ca1c402cb7e61935f665e5ab1ed738ca17  challenge.ndjson
+b938cb0ecac0a61cc4469c181e301691b7a4627b419cdd735d6d1ed1cf02bcfd  solution.ndjson
+Running sandboxed Comparator and nanoda in Linux
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

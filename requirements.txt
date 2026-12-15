@@ -1,0 +1,1 @@
+# No third-party Python packages. Also requires Bash, elan, Lean 4.36.0 and the pinned Mathlib.
